@@ -1,15 +1,26 @@
 <!-- facts:top:start -->
 <a href="https://chasebuilds.github.io/?utm_source=github&utm_medium=profile"><img src="assets/banner-ai.jpg" alt="Chase Caicedo · Chase Builds: Messy data in. Numbers you can trust out." width="100%"></a>
 
-<h3 align="center">Chase Caicedo · Data analyst who builds tested data tools in Python, SQL and Excel.</h3>
-<p align="center">Messy data in. Numbers you can trust out. I build data tools that log every change, flag what they are not sure about, and get measured against known answers.<br>B.S. Information Technology Management student at the University of Pikeville. Open to junior data analyst, data quality analyst, reporting analyst roles and freelance data work.</p>
+<h3 align="center">Chase Caicedo · Chase Builds</h3>
+<p align="center"><b>Excel and Google Sheets cleanup · PDF to Excel · list merging · weekly reports · Python automation</b><br>for small businesses, with every change logged and every result measured against known answers.</p>
+<p align="center">Data analyst who builds tested data tools in Python, SQL and Excel. Information Technology Management student in Kentucky. Open to junior data analyst, data quality analyst, reporting analyst roles and freelance data work.</p>
 
 <p align="center">
 <a href="https://chasebuilds.github.io/?utm_source=github&utm_medium=profile"><b>Portfolio</b></a> ·
-<a href="https://www.linkedin.com/in/chase-caicedo-339133432"><b>LinkedIn</b></a> ·
 <a href="https://www.upwork.com/freelancers/~0107f20574d26eac0e"><b>Hire on Upwork</b></a> ·
+<a href="https://www.linkedin.com/in/chase-caicedo-339133432"><b>LinkedIn</b></a> ·
 <a href="https://calendly.com/chasebuilds-ky/30min"><b>Book a call</b></a>
 </p>
+
+### What a small business can send me
+
+| You have | You get back | Proof |
+|---|---|---|
+| A messy Excel or CSV file | The cleaned file, an audit sheet of every change, a review sheet for anything uncertain | [excel-cleaner-pro](https://github.com/chasebuilds/excel-cleaner-pro): 5,615 of 5,627 fixable errors fixed |
+| A stack of invoice PDFs | One Excel workbook with a confidence score on every field | [pdf-to-excel](https://github.com/chasebuilds/pdf-to-excel): 3,600 of 3,600 fields correct on 400 invoices |
+| The same customers in several files | One record per customer, conflicts shown | [data-merger](https://github.com/chasebuilds/data-merger): 28,512 rows from 5 files, 0 false merges |
+| A report you rebuild by hand every week | A one-command Excel report that refuses to publish bad numbers | [automated-reporting-system](https://github.com/chasebuilds/automated-reporting-system): 876 of 876 KPIs exact |
+| A Google Sheet you babysit | Apps Script that emails, invoices and reminds on its own | [sheets-automations](https://github.com/chasebuilds/sheets-automations) |
 
 ### Start here: three case studies
 
@@ -19,7 +30,7 @@
 | [Weekly report with a data-quality gate](https://github.com/chasebuilds/automated-reporting-system) · [live](https://chasebuilds.github.io/automated-reporting-system/) | 876 of 876 KPIs exact over 12 test weeks; caught 18 of 18 planted faults with control totals, 0 false alarms; refuses to publish a bad week. |
 | [Home-value model with honest evaluation](https://github.com/chasebuilds/home-value-model) · [live](https://chasebuilds.github.io/home-value-model/) | 6.0% median error and 72.4% of estimates within 10% on 718 held-out sales, against 11.6% and 43.0% for a price-per-square-foot rule. |
 
-<sub>**876 / 876** report KPIs matching known truth, across 12 test weeks · **6.0%** median error valuing 718 real home sales the model never saw · **31** Kentucky counties analyzed from 41 raw Census files · **60** original public projects on GitHub</sub>
+<sub>**876 / 876** report KPIs matching known truth, across 12 test weeks · **6.0%** median error valuing 718 real home sales the model never saw · **31** Kentucky counties analyzed from 41 raw Census files · **61** original public projects on GitHub</sub>
 
 ---
 
