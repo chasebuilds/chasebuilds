@@ -33,7 +33,7 @@
 | [Weekly report with a data-quality gate](https://github.com/chasebuilds/automated-reporting-system) · [live](https://chasebuilds.github.io/automated-reporting-system/) | 876 of 876 KPIs exact over 12 test weeks; caught 18 of 18 planted faults with control totals, 0 false alarms; refuses to publish a bad week. |
 | [Home-value model with honest evaluation](https://github.com/chasebuilds/home-value-model) · [live](https://chasebuilds.github.io/home-value-model/) | 6.0% median error and 72.4% of estimates within 10% on 718 held-out sales, against 11.6% and 43.0% for a price-per-square-foot rule. |
 
-<sub>**876 / 876** report KPIs matching known truth, across 12 test weeks · **6.0%** median error valuing 718 real home sales the model never saw · **31** Kentucky counties analyzed from 41 raw Census files · **196** original public projects on GitHub</sub>
+<sub>**876 / 876** report KPIs matching known truth, across 12 test weeks · **6.0%** median error valuing 718 real home sales the model never saw · **31** Kentucky counties analyzed from 41 raw Census files · **197** original public projects on GitHub</sub>
 
 ---
 
