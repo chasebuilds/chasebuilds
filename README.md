@@ -42,6 +42,8 @@
 <!--FLAGSHIP-->
 ## Side projects
 
+<sub>Things I build for fun. Each one runs in the browser; click a picture to play.</sub>
+
 <table>
 <tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/formula-city/"><img src="https://chasebuilds.github.io/formula-city/media/city.png" alt="formula-city" width="100%"></a><br><b>formula-city</b><br>Drop in a spreadsheet and it becomes a glowing night city: every cell a building, every formula a light pipe, every error a cracked tower you can fix. Reads .xlsx in the browser; plain JavaScript, no dependencies.<br><sub>Built-in demo workbooks; 112 tests</sub><br><a href="https://chasebuilds.github.io/formula-city/"><b>Try it live</b></a> · <a href="https://github.com/chasebuilds/formula-city">GitHub</a></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/csv-aquarium/"><img src="https://chasebuilds.github.io/csv-aquarium/media/frogs-dark.png" alt="csv-aquarium" width="100%"></a><br><b>csv-aquarium</b><br>Drop in a CSV and every row becomes a fish in a glowing aquarium. Columns become size, color and speed, so outliers swim out on their own. Preloaded tanks to play with, works on a phone.<br><sub>Runs fully in the browser, nothing uploaded; 64 tests</sub><br><a href="https://chasebuilds.github.io/csv-aquarium/"><b>Try it live</b></a> · <a href="https://github.com/chasebuilds/csv-aquarium">GitHub</a></td></tr>
 <tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/byway/"><img src="https://chasebuilds.github.io/byway/media/hero.jpg" alt="Byway" width="100%"></a><br><b>Byway</b><br>Daily rare-answer trivia: name a county, town or local food, and the rarer your answer the more you score. Pick a state, play today's prompt, share your map.<br><sub>Five states from Census data, cities and food modes; 89 tests</sub><br><a href="https://chasebuilds.github.io/byway/"><b>Try it live</b></a> · <a href="https://github.com/chasebuilds/byway">GitHub</a></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/sound-garden/"><img src="https://chasebuilds.github.io/img/sound-garden-anim.webp" alt="sound-garden" width="100%"></a><br><b>sound-garden</b><br>Plant seeds that grow into music. Plants grow by simple cellular rules and a sweeping band of light plays them in a scale you pick. Synthesized Web Audio voices, a lookahead scheduler and WAV loop recording; no dependencies.<br><sub>One garden tick takes 0.03 ms in Node; a frame paints in 0.9 to 1.4 ms in Edge; a 10 min realtime soak had 0 console errors; first-run guide and Game Lab challenges; 197 tests</sub><br><a href="https://chasebuilds.github.io/sound-garden/"><b>Try it live</b></a> · <a href="https://github.com/chasebuilds/sound-garden">GitHub</a></td></tr>
@@ -51,41 +53,14 @@
 </table>
 <!--/FLAGSHIP-->
 
-<a id="top"></a>
-
-## Pick your industry
-
-<table>
-<tr>
-<td width="25%" valign="top"><a href="#ai-and-automation"><b>🤖 AI and automation</b></a><br><sub>local AI, scripts, APIs</sub></td>
-<td width="25%" valign="top"><a href="#real-estate-and-appraisal"><b>🏠 Real estate and appraisal</b></a><br><sub>agents, appraisers, assessors</sub></td>
-<td width="25%" valign="top"><a href="#small-business-and-local-services"><b>🛠️ Small business</b></a><br><sub>shops, trades, restaurants</sub></td>
-<td width="25%" valign="top"><a href="#office-bookkeeping-and-admin"><b>📑 Office and bookkeeping</b></a><br><sub>spreadsheets, PDFs, invoices</sub></td>
-</tr>
-<tr>
-<td width="25%" valign="top"><a href="#construction-and-land"><b>⛰️ Construction and land</b></a><br><sub>developers, builders, surveyors</sub></td>
-<td width="25%" valign="top"><a href="#marketing-and-creative"><b>🎨 Marketing and creative</b></a><br><sub>brands, agencies, landing pages</sub></td>
-<td width="25%" valign="top"><a href="#data-and-analytics"><b>📊 Data and analytics</b></a><br><sub>reports, dashboards, data quality</sub></td>
-<td width="25%" valign="top"><a href="#security-and-it"><b>🔒 Security and IT</b></a><br><sub>website checkups, private tools</sub></td>
-</tr>
-</table>
-
-<details>
-<summary><b>Everything on this page</b> (full table of contents)</summary>
-
-| Start here | Browse the work | Proof | Work with me |
-|---|---|---|---|
-| [Pick your industry](#pick-your-industry) | [Featured demos](#featured) | [Benchmarks](#benchmarks) | [Services](#services) |
-| [How I work](#how-i-work) | [By industry](#real-estate-and-appraisal) | [How I test](#how-i-test) | [Book a free call](https://calendly.com/chasebuilds-ky/30min) |
-| [FAQ](#faq) | [By skill](#by-skill) | [Tech stack](#tech-stack) | [Website](https://chasebuilds.github.io) |
-| [Now building](#now-building) | [Live demos](#live-demos) | [Releases](https://github.com/chasebuilds?tab=repositories) | [Reuse and license](#reuse-and-license) |
-| | [All projects](#all-projects) | | [Privacy](#privacy) |
-
-</details>
-
 ---
 
-## AI and automation
+## Browse by industry
+
+<sub>Click a field to open its tools. Every card links to the code, and most to a live demo.</sub>
+
+<details>
+<summary><b>AI and automation</b> &nbsp;<sub>local AI, scripts, APIs · 8 tools</sub></summary>
 
 For anyone who wants the repetitive part of a job done by a script or a private AI.
 
@@ -95,9 +70,10 @@ For anyone who wants the repetitive part of a job done by a script or a private 
 <tr><td width="33%" valign="top"><a href="https://chasebuilds.github.io/sheets-automations/"><img src="https://chasebuilds.github.io/img/sheets-automations-sm.webp" alt="sheets-automations" width="100%"></a><br><b><a href="https://github.com/chasebuilds/sheets-automations">sheets-automations</a></b><br>Spreadsheets that email, invoice and remind on their own.<br><sub><a href="https://github.com/chasebuilds/sheets-automations">Code</a> · <a href="https://chasebuilds.github.io/sheets-automations/">Live demo</a></sub></td><td width="33%" valign="top"><a href="https://github.com/chasebuilds/self-healing-agents"><img src="https://raw.githubusercontent.com/chasebuilds/self-healing-agents/main/docs/run.png" alt="self-healing-agents" width="100%"></a><br><b><a href="https://github.com/chasebuilds/self-healing-agents">self-healing-agents</a></b><br>Agents that check whether their own output still reaches a person.<br><sub><a href="https://github.com/chasebuilds/self-healing-agents">Code</a></sub></td></tr>
 </table>
 
-<sub>[Back to top](#top)</sub>
+</details>
 
-## Real estate and appraisal
+<details>
+<summary><b>Real estate and appraisal</b> &nbsp;<sub>agents, appraisers, assessors · 11 tools</sub></summary>
 
 For agents, appraisers and assessors who live in comps, spreadsheets and MLS exports.
 
@@ -113,9 +89,12 @@ For agents, appraisers and assessors who live in comps, spreadsheets and MLS exp
 <tr><td width="33%" valign="top"><a href="https://chasebuilds.github.io/assessment-ratio-study/"><img src="https://chasebuilds.github.io/img/assessment-ratio-study-sm.webp" alt="assessment-ratio-study" width="100%"></a><br><b><a href="https://github.com/chasebuilds/assessment-ratio-study">assessment-ratio-study</a></b><br>Assessment ratio study toolkit: IAAO-style COD, PRD, PRB, sales-chasing checks, Excel and HTML reports. Analysis tool, not an appraisal.<br><sub><a href="https://github.com/chasebuilds/assessment-ratio-study">Code</a> · <a href="https://chasebuilds.github.io/assessment-ratio-study/">Live demo</a></sub></td><td width="33%" valign="top"><a href="https://chasebuilds.github.io/housing-market-trends/"><img src="https://chasebuilds.github.io/img/housing-market-trends-sm.webp" alt="housing-market-trends" width="100%"></a><br><b><a href="https://github.com/chasebuilds/housing-market-trends">housing-market-trends</a></b><br>Housing market-conditions analysis for appraisers and agents: monthly metrics, time-adjustment rate with confidence band, and a live dashboard. Education tool, not an appraisal.<br><sub><a href="https://github.com/chasebuilds/housing-market-trends">Code</a> · <a href="https://chasebuilds.github.io/housing-market-trends/">Live demo</a></sub></td><td width="33%" valign="top"><a href="https://chasebuilds.github.io/valuation-report-builder/"><img src="https://chasebuilds.github.io/img/valuation-report-builder-sm.webp" alt="valuation-report-builder" width="100%"></a><br><b><a href="https://github.com/chasebuilds/valuation-report-builder">valuation-report-builder</a></b><br>Property valuation report generator: one YAML/JSON input to PDF + HTML. Analysis tool, not a USPAP appraisal.<br><sub><a href="https://github.com/chasebuilds/valuation-report-builder">Code</a> · <a href="https://chasebuilds.github.io/valuation-report-builder/">Live demo</a></sub></td></tr>
 </table>
 
-<sub>Analysis and education tools, not appraisals. [Back to top](#top)</sub>
+<sub>Analysis and education tools, not appraisals.</sub>
 
-## Small business and local services
+</details>
+
+<details>
+<summary><b>Small business and local services</b> &nbsp;<sub>shops, trades, restaurants · 21 tools</sub></summary>
 
 For shops, trades, salons and restaurants that need to be found online and stop doing things by hand.
 
@@ -129,9 +108,10 @@ For shops, trades, salons and restaurants that need to be found online and stop 
 <tr><td width="33%" valign="top"><a href="https://github.com/chasebuilds/shift-swap"><img src="https://chasebuilds.github.io/img/shift-swap-sm.webp" alt="shift-swap" width="100%"></a><br><b><a href="https://github.com/chasebuilds/shift-swap">shift-swap</a></b><br>Lets staff trade, give away and pick up shifts while it checks each request against overtime, rest and certification rules, explains every yes or no, and offers open shifts fairly. Illustrative rules and made-up demo data; not legal advice. Pairs with <a href="https://github.com/chasebuilds/sched-solve">sched-solve</a>, <a href="https://github.com/chasebuilds/oncall-rot">oncall-rot</a> and <a href="https://github.com/chasebuilds/pto-ledger">pto-ledger</a>.<br><sub><a href="https://github.com/chasebuilds/shift-swap">Code</a></sub></td><td width="33%" valign="top"><a href="https://github.com/chasebuilds/commission-calc"><img src="https://chasebuilds.github.io/img/commission-calc-sm.webp" alt="commission-calc" width="100%"></a><br><b><a href="https://github.com/chasebuilds/commission-calc">commission-calc</a></b><br>Calculates what each salesperson earns from their deals under the company's commission plan, including tiers, splits, clawbacks and draws, and explains every line of their statement. Made-up demo company; not legal, tax or payroll advice. Pairs with <a href="https://github.com/chasebuilds/payroll-check">payroll-check</a> and <a href="https://github.com/chasebuilds/shift-swap">shift-swap</a>.<br><sub><a href="https://github.com/chasebuilds/commission-calc">Code</a></sub></td><td width="33%" valign="top"><a href="https://github.com/chasebuilds/deliv-sched"><img src="https://chasebuilds.github.io/img/deliv-sched-sm.webp" alt="deliv-sched" width="100%"></a><br><b><a href="https://github.com/chasebuilds/deliv-sched">deliv-sched</a></b><br>Books delivery trucks onto a warehouse's dock doors, explains exactly why any load could not fit, estimates which trucks will rack up waiting fees, and shows what an extra door or longer hours would buy. Made-up facility and carriers; not operational advice. Pairs with <a href="https://github.com/chasebuilds/route-opt">route-opt</a> and <a href="https://github.com/chasebuilds/sched-solve">sched-solve</a>.<br><sub><a href="https://github.com/chasebuilds/deliv-sched">Code</a></sub></td></tr>
 </table>
 
-<sub>[Back to top](#top)</sub>
+</details>
 
-## Office, bookkeeping and admin
+<details>
+<summary><b>Office, bookkeeping and admin</b> &nbsp;<sub>spreadsheets, PDFs, invoices · 56 tools</sub></summary>
 
 For offices where the real work happens in Excel, PDFs and email attachments.
 
@@ -163,9 +143,10 @@ For offices where the real work happens in Excel, PDFs and email attachments.
 <tr><td width="33%" valign="top"><a href="https://chasebuilds.github.io/csv-combine-split/"><img src="https://chasebuilds.github.io/img/csv-combine-split-sm.webp" alt="csv-combine-split" width="100%"></a><br><b><a href="https://github.com/chasebuilds/csv-combine-split">csv-combine-split</a></b><br>Combine a folder of CSV and Excel files into one with aligned columns, or split a big file by value or size.<br><sub><a href="https://github.com/chasebuilds/csv-combine-split">Code</a> · <a href="https://chasebuilds.github.io/csv-combine-split/">Live demo</a></sub></td><td width="33%" valign="top"><a href="https://chasebuilds.github.io/table-export-extension/"><img src="https://chasebuilds.github.io/img/table-export-extension-sm.webp" alt="table-export-extension" width="100%"></a><br><b><a href="https://github.com/chasebuilds/table-export-extension">table-export-extension</a></b><br>Chrome/Edge extension (MV3, TypeScript): find tables on a page, export one to CSV or XLSX, or copy as TSV. Your data never leaves the browser.<br><sub><a href="https://github.com/chasebuilds/table-export-extension">Code</a> · <a href="https://chasebuilds.github.io/table-export-extension/">Live demo</a></sub></td></tr>
 </table>
 
-<sub>[Back to top](#top)</sub>
+</details>
 
-## Construction and land
+<details>
+<summary><b>Construction and land</b> &nbsp;<sub>developers, builders, surveyors · 4 tools</sub></summary>
 
 For developers, builders and anyone sizing up a piece of ground before paying an engineer.
 
@@ -174,9 +155,12 @@ For developers, builders and anyone sizing up a piece of ground before paying an
 <tr><td width="33%" valign="top"><a href="https://chasebuilds.github.io/pc-build-planner/"><img src="https://chasebuilds.github.io/img/pc-build-planner-sm.webp" alt="pc-build-planner" width="100%"></a><br><b><a href="https://github.com/chasebuilds/pc-build-planner">pc-build-planner</a></b><br>A parts list for an office or CAD workstation where every part fits.<br><sub><a href="https://github.com/chasebuilds/pc-build-planner">Code</a> · <a href="https://chasebuilds.github.io/pc-build-planner/">Live demo</a></sub></td></tr>
 </table>
 
-<sub>Screening tools, not engineering. [Back to top](#top)</sub>
+<sub>Screening tools, not engineering.</sub>
 
-## Marketing and creative
+</details>
+
+<details>
+<summary><b>Marketing and creative</b> &nbsp;<sub>brands, agencies, landing pages · 7 tools</sub></summary>
 
 For brands and landing pages that should make people stop scrolling.
 
@@ -191,9 +175,10 @@ For brands and landing pages that should make people stop scrolling.
 <tr><td width="33%" valign="top"><a href="https://chasebuilds.github.io/cursor-fluid/"><img src="https://chasebuilds.github.io/img/cursor-fluid-sm.webp" alt="cursor-fluid" width="100%"></a><br><b><a href="https://github.com/chasebuilds/cursor-fluid">cursor-fluid</a></b><br>A tiny WebGL2 fluid simulation that follows the cursor or finger. One ES module, no dependencies, 7 KB gzipped.<br><sub><a href="https://github.com/chasebuilds/cursor-fluid">Code</a> · <a href="https://chasebuilds.github.io/cursor-fluid/">Live demo</a></sub></td><td width="33%" valign="top"><a href="https://chasebuilds.github.io/motion-design-gallery/"><img src="https://chasebuilds.github.io/img/motion-design-gallery-sm.webp" alt="motion-design-gallery" width="100%"></a><br><b><a href="https://github.com/chasebuilds/motion-design-gallery">motion-design-gallery</a></b><br>Eleven copy-paste web animation pieces in vanilla HTML, CSS and JS. Live demos, reduced-motion safe.<br><sub><a href="https://github.com/chasebuilds/motion-design-gallery">Code</a> · <a href="https://chasebuilds.github.io/motion-design-gallery/">Live demo</a></sub></td></tr>
 </table>
 
-<sub>[Back to top](#top)</sub>
+</details>
 
-## Data and analytics
+<details>
+<summary><b>Data and analytics</b> &nbsp;<sub>reports, dashboards, data quality · 31 tools</sub></summary>
 
 For teams that need numbers they can trust and reports that build themselves.
 
@@ -217,9 +202,10 @@ For teams that need numbers they can trust and reports that build themselves.
 <tr><td width="33%" valign="top"><a href="https://chasebuilds.github.io/lead-list-qa/"><img src="https://chasebuilds.github.io/img/lead-list-qa-sm.webp" alt="lead-list-qa" width="100%"></a><br><b><a href="https://github.com/chasebuilds/lead-list-qa">lead-list-qa</a></b><br>Offline quality checks for B2B contact lists: email and phone format, duplicates, role and free-mail addresses, title buckets.<br><sub><a href="https://github.com/chasebuilds/lead-list-qa">Code</a> · <a href="https://chasebuilds.github.io/lead-list-qa/">Live demo</a></sub></td></tr>
 </table>
 
-<sub>[Back to top](#top)</sub>
+</details>
 
-## Security and IT
+<details>
+<summary><b>Security and IT</b> &nbsp;<sub>website checkups, private tools · 52 tools</sub></summary>
 
 For small businesses that want to know their website and files are safe, without a big IT bill.
 
@@ -244,26 +230,16 @@ For small businesses that want to know their website and files are safe, without
 <tr><td width="33%" valign="top"><a href="https://github.com/chasebuilds/patch-sla"><img src="https://chasebuilds.github.io/img/patch-sla-sm.webp" alt="patch-sla" width="100%"></a><br><b><a href="https://github.com/chasebuilds/patch-sla">patch-sla</a></b><br>Tracks whether a team fixes security vulnerabilities by their deadlines, which ones are overdue, who owns them and how fast fixes really happen, from the reports their scanner already produces. Made-up demo organization; it does not scan anything. Pairs with <a href="https://github.com/chasebuilds/kev-radar">kev-radar</a> and <a href="https://github.com/chasebuilds/osv-lockcheck">osv-lockcheck</a>.<br><sub><a href="https://github.com/chasebuilds/patch-sla">Code</a></sub></td><td width="33%"></td><td width="33%"></td></tr>
 </table>
 
-<sub>Checkups only on sites you own, with your OK. [Back to top](#top)</sub>
+<sub>Checkups only on sites you own, with your OK.</sub>
 
+</details>
 
 ---
 
-### Featured
+## Proof
 
-Live demos run in the browser. Click a picture to open one.
-
-<!--SHOWCASE-->
-<table>
-<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/ops-map-dashboard/"><img src="https://chasebuilds.github.io/img/ops-map-dashboard-sm.webp" alt="ops-map-dashboard" width="100%"></a><br><b><a href="https://github.com/chasebuilds/ops-map-dashboard">ops-map-dashboard</a></b><br>Dispatch dashboard on real OpenStreetMap streets: glass panels over an SVG map, crews animated along roads, dispatch to invoice flow.</td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/r3f-showcase/"><img src="https://chasebuilds.github.io/img/r3f-showcase-sm.webp" alt="r3f-showcase" width="100%"></a><br><b><a href="https://github.com/chasebuilds/r3f-showcase">r3f-showcase</a></b><br>React Three Fiber scenes: product configurator, scroll-driven hero, gallery wall, GLSL lava planet.<br><sub>Lighthouse mobile 76 to 90 on the 3D pages</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/webgpu-agent-kit/"><img src="https://chasebuilds.github.io/img/webgpu-agent-kit-sm.webp" alt="webgpu-agent-kit" width="100%"></a><br><b><a href="https://github.com/chasebuilds/webgpu-agent-kit">webgpu-agent-kit</a></b><br>10 WebGPU examples, naga WGSL validation, a CLI and an MCP server so coding agents write GPU code that runs.<br><sub>10 of 10 examples render with no validation errors</sub></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/liquid-logo-studio/"><img src="https://chasebuilds.github.io/img/liquid-logo-studio-sm.webp" alt="liquid-logo-studio" width="100%"></a><br><b><a href="https://github.com/chasebuilds/liquid-logo-studio">liquid-logo-studio</a></b><br>Logo to liquid metal: distance-field bevel and reflection shader in WebGL2, PNG and WebM export, one-tag embed.<br><sub>Embed script 8,000 bytes gzipped</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/cursor-fluid/"><img src="https://chasebuilds.github.io/img/cursor-fluid-sm.webp" alt="cursor-fluid" width="100%"></a><br><b><a href="https://github.com/chasebuilds/cursor-fluid">cursor-fluid</a></b><br>Stable-fluids solver in WebGL2: advection, Jacobi pressure solve, vorticity confinement, adaptive quality.<br><sub>6,984 bytes gzipped, zero dependencies</sub></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/dither-pond/"><img src="https://chasebuilds.github.io/img/dither-pond-sm.webp" alt="dither-pond" width="100%"></a><br><b><a href="https://github.com/chasebuilds/dither-pond">dither-pond</a></b><br>three.js scene through an ordered-dither pass: Bayer 4x4 and 8x8, void-and-cluster blue noise, time-of-day palettes.<br><sub>38 fps with software rendering, no GPU</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/window-hero/"><img src="https://chasebuilds.github.io/img/window-hero-sm.webp" alt="window-hero" width="100%"></a><br><b><a href="https://github.com/chasebuilds/window-hero">window-hero</a></b><br>Off-axis projection driven by on-device face tracking (MediaPipe FaceLandmarker) for a window-into-a-room landing hero.<br><sub>1,070 fps uncapped; tracker loads only after opt-in</sub></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/land-feasibility-3d/"><img src="https://chasebuilds.github.io/img/land-feasibility-3d-sm.webp" alt="land-feasibility-3d" width="100%"></a><br><b><a href="https://github.com/chasebuilds/land-feasibility-3d">land-feasibility-3d</a></b><br>USGS LiDAR terrain in 3D with slope classes, lot layout, cut and fill, flood and stream checks.<br><sub>Pad cut volumes within 3.9% on synthetic terrain</sub></td></tr>
-<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/home-value-model/"><img src="https://chasebuilds.github.io/img/home-value-model-sm.webp" alt="home-value-model" width="100%"></a><br><b><a href="https://github.com/chasebuilds/home-value-model">home-value-model</a></b><br>Automated valuation model: hedonic ridge and gradient boosting, time-split test, IAAO accuracy metrics.<br><sub>6.0% median error on 718 later Ames, Iowa sales</sub></td></tr>
-</table>
-<!--/SHOWCASE-->
-
-### Benchmarks
+<details>
+<summary><b>Benchmarks</b> &nbsp;<sub>scored against data where the right answer is known</sub></summary>
 
 Scored by a script against data where the right answer is known. Each repo's `BENCHMARK.md` says how it was measured and where it falls short.
 
@@ -285,129 +261,80 @@ Scored by a script against data where the right answer is known. Each repo's `BE
 | [pdf-qa-local](https://github.com/chasebuilds/pdf-qa-local) | Ask questions about a folder of PDFs and get answers that cite the file and page. Runs on your own computer, so documents stay private | Right page cited on 29 of 30 test questions, 12 of 12 unanswerable questions refused, in the browser too |
 <!--/BENCH-->
 
-<sub>[Back to top](#top)</sub>
+</details>
 
-### By skill
+<details>
+<summary><b>More live demos</b> &nbsp;<sub>3D, shaders, dashboards</sub></summary>
 
-<!--GROUPS-->
-#### Data cleanup and PDFs
+Live demos run in the browser. Click a picture to open one.
 
-- **[pdf-to-excel](https://github.com/chasebuilds/pdf-to-excel)** · Invoice PDFs to one Excel workbook, with a confidence score on every field. 3,600 of 3,600 fields correct on 400 invoices in 10 layouts. [Live demo](https://chasebuilds.github.io/pdf-to-excel/).
-- **[excel-cleaner-pro](https://github.com/chasebuilds/excel-cleaner-pro)** · Cleans messy CSV and Excel files and logs every change on an audit sheet. 5,615 of 5,627 fixable errors fixed, 611 of 611 unsafe values flagged. [Live demo](https://chasebuilds.github.io/excel-cleaner-pro/).
-- **[data-merger](https://github.com/chasebuilds/data-merger)** · Merges customer lists with different columns into one record per customer. 28,512 rows from 5 files with 0 false merges. [Live demo](https://chasebuilds.github.io/data-merger/).
-- **[small-business-county-study](https://github.com/chasebuilds/small-business-county-study)** · Small-business conditions in 31 Eastern Kentucky counties from free Census files, with charts and a written report rebuilt from one command. [Live demo](https://chasebuilds.github.io/small-business-county-study/).
-- Plus 81 more in the full list below.
+<!--SHOWCASE-->
+<table>
+<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/ops-map-dashboard/"><img src="https://chasebuilds.github.io/img/ops-map-dashboard-sm.webp" alt="ops-map-dashboard" width="100%"></a><br><b><a href="https://github.com/chasebuilds/ops-map-dashboard">ops-map-dashboard</a></b><br>Dispatch dashboard on real OpenStreetMap streets: glass panels over an SVG map, crews animated along roads, dispatch to invoice flow.</td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/r3f-showcase/"><img src="https://chasebuilds.github.io/img/r3f-showcase-sm.webp" alt="r3f-showcase" width="100%"></a><br><b><a href="https://github.com/chasebuilds/r3f-showcase">r3f-showcase</a></b><br>React Three Fiber scenes: product configurator, scroll-driven hero, gallery wall, GLSL lava planet.<br><sub>Lighthouse mobile 76 to 90 on the 3D pages</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/webgpu-agent-kit/"><img src="https://chasebuilds.github.io/img/webgpu-agent-kit-sm.webp" alt="webgpu-agent-kit" width="100%"></a><br><b><a href="https://github.com/chasebuilds/webgpu-agent-kit">webgpu-agent-kit</a></b><br>10 WebGPU examples, naga WGSL validation, a CLI and an MCP server so coding agents write GPU code that runs.<br><sub>10 of 10 examples render with no validation errors</sub></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/liquid-logo-studio/"><img src="https://chasebuilds.github.io/img/liquid-logo-studio-sm.webp" alt="liquid-logo-studio" width="100%"></a><br><b><a href="https://github.com/chasebuilds/liquid-logo-studio">liquid-logo-studio</a></b><br>Logo to liquid metal: distance-field bevel and reflection shader in WebGL2, PNG and WebM export, one-tag embed.<br><sub>Embed script 8,000 bytes gzipped</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/cursor-fluid/"><img src="https://chasebuilds.github.io/img/cursor-fluid-sm.webp" alt="cursor-fluid" width="100%"></a><br><b><a href="https://github.com/chasebuilds/cursor-fluid">cursor-fluid</a></b><br>Stable-fluids solver in WebGL2: advection, Jacobi pressure solve, vorticity confinement, adaptive quality.<br><sub>6,984 bytes gzipped, zero dependencies</sub></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/dither-pond/"><img src="https://chasebuilds.github.io/img/dither-pond-sm.webp" alt="dither-pond" width="100%"></a><br><b><a href="https://github.com/chasebuilds/dither-pond">dither-pond</a></b><br>three.js scene through an ordered-dither pass: Bayer 4x4 and 8x8, void-and-cluster blue noise, time-of-day palettes.<br><sub>38 fps with software rendering, no GPU</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/window-hero/"><img src="https://chasebuilds.github.io/img/window-hero-sm.webp" alt="window-hero" width="100%"></a><br><b><a href="https://github.com/chasebuilds/window-hero">window-hero</a></b><br>Off-axis projection driven by on-device face tracking (MediaPipe FaceLandmarker) for a window-into-a-room landing hero.<br><sub>1,070 fps uncapped; tracker loads only after opt-in</sub></td><td width="50%" valign="top"><a href="https://chasebuilds.github.io/land-feasibility-3d/"><img src="https://chasebuilds.github.io/img/land-feasibility-3d-sm.webp" alt="land-feasibility-3d" width="100%"></a><br><b><a href="https://github.com/chasebuilds/land-feasibility-3d">land-feasibility-3d</a></b><br>USGS LiDAR terrain in 3D with slope classes, lot layout, cut and fill, flood and stream checks.<br><sub>Pad cut volumes within 3.9% on synthetic terrain</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://chasebuilds.github.io/home-value-model/"><img src="https://chasebuilds.github.io/img/home-value-model-sm.webp" alt="home-value-model" width="100%"></a><br><b><a href="https://github.com/chasebuilds/home-value-model">home-value-model</a></b><br>Automated valuation model: hedonic ridge and gradient boosting, time-split test, IAAO accuracy metrics.<br><sub>6.0% median error on 718 later Ames, Iowa sales</sub></td></tr>
+</table>
+<!--/SHOWCASE-->
 
-#### Real estate
+</details>
 
-- **[comparable-sales-grid](https://github.com/chasebuilds/comparable-sales-grid)** · Sales comparison grid: finds comps, adjusts each line with rates measured from the sales file, and reconciles a value range. Within 5% of true value on 93.0% of 200 synthetic test homes. [Live demo](https://chasebuilds.github.io/comparable-sales-grid/).
-- **[home-value-model](https://github.com/chasebuilds/home-value-model)** · Automated valuation model tested on later sales, with a confidence score that says when not to trust an estimate. 6.0% median error, 72.4% within 10%, on 718 later Ames, Iowa sales. [Live demo](https://chasebuilds.github.io/home-value-model/).
-- **[listing-kit](https://github.com/chasebuilds/listing-kit)** · One YAML file to a fast listing website and a my-listings page (gallery, map, open house calendar, payment estimate, print flyer), plus a fair-housing wording checker. Checker precision 95.2% on 143 held-out sentences; Lighthouse 100 on every demo page. [Live demo](https://chasebuilds.github.io/listing-kit/).
-- **[seller-net-sheet-cma](https://github.com/chasebuilds/seller-net-sheet-cma)** · Seller net sheet and buyer cash to close with three price scenarios and proration formulas shown, plus a CMA listing presentation from a comps file. 20,000 of 20,000 prorations match a reference to the cent. [Live demo](https://chasebuilds.github.io/seller-net-sheet-cma/).
-- Plus 7 more in the full list below.
+---
 
-#### Maps, 3D and land
+## How I work
 
-- **[land-feasibility-3d](https://github.com/chasebuilds/land-feasibility-3d)** · First-pass land study in the browser: USGS LiDAR terrain in 3D, slope classes, lots and pads, cut and fill, flood and stream checks, four-exit pro forma. Pad cut volumes within 3.9% on synthetic terrain; turned lot grid fits 1,560 vs 1,275 lots on 100 ridges. [Live demo](https://chasebuilds.github.io/land-feasibility-3d/).
-
-#### Websites and design
-
-- **[local-business-site](https://github.com/chasebuilds/local-business-site)** · One YAML file to a fast, mobile-first one-page website for a local business, in three themes. [Live demo](https://chasebuilds.github.io/local-business-site/).
-- **[motion-design-gallery](https://github.com/chasebuilds/motion-design-gallery)** · Eleven copy-paste web animations in plain HTML, CSS and JavaScript, safe for visitors who turn motion off. [Live demo](https://chasebuilds.github.io/motion-design-gallery/).
-- **[r3f-showcase](https://github.com/chasebuilds/r3f-showcase)** · Four interactive 3D website pieces in React Three Fiber: product configurator, scroll-driven hero, gallery wall and a shader planet. Lighthouse mobile score 100 on the overview, 76 to 90 on the 3D pages. [Live demo](https://chasebuilds.github.io/r3f-showcase/).
-- **[liquid-logo-studio](https://github.com/chasebuilds/liquid-logo-studio)** · Any SVG or PNG logo to animated liquid chrome, gold or holographic metal, saved as PNG or WebM or embedded with one script. Embed script is 8,000 bytes gzipped. [Live demo](https://chasebuilds.github.io/liquid-logo-studio/).
-- Plus 9 more in the full list below.
-
-#### Apps and dashboards
-
-- **[ops-map-dashboard](https://github.com/chasebuilds/ops-map-dashboard)** · Live dispatch dashboard for a local service business: jobs on a real Pikeville street map, crews driving the roads, revenue and on-time rate. [Live demo](https://chasebuilds.github.io/ops-map-dashboard/).
-- **[react-analytics-dashboard](https://github.com/chasebuilds/react-analytics-dashboard)** · Sales and operations dashboard in React and TypeScript: key figures, trend charts, filters and CSV export. [Live demo](https://chasebuilds.github.io/react-analytics-dashboard/).
-- **[pc-build-planner](https://github.com/chasebuilds/pc-build-planner)** · Pick a budget and use case, get a PC parts list where every part fits, with the reason for each pick. [Live demo](https://chasebuilds.github.io/pc-build-planner/).
-- **[field-service-pwa](https://github.com/chasebuilds/field-service-pwa)** · Phone app for trades crews: job tickets, checklists, photos, parts, time, customer signature and invoice. Works offline. [Live demo](https://chasebuilds.github.io/field-service-pwa/).
-- Plus 17 more in the full list below.
-
-#### APIs and automation
-
-- **[webgpu-agent-kit](https://github.com/chasebuilds/webgpu-agent-kit)** · Helps AI coding agents write working WebGPU code: ten live examples, a line-numbered WGSL checker, a CLI and an MCP server. 10 of 10 examples render with no validation errors. [Live demo](https://chasebuilds.github.io/webgpu-agent-kit/).
-- **[appointment-booking-api](https://github.com/chasebuilds/appointment-booking-api)** · Booking backend for a small business: staff hours, time off, no double-booking, time-zone-correct slots. [Live demo](https://chasebuilds.github.io/appointment-booking-api/).
-- **[rate-limit-lab](https://github.com/chasebuilds/rate-limit-lab)** · Eight API rate limiters behind one interface: fixed window, sliding log, sliding counter, token bucket, leaky bucket as a meter and as a queue, GCRA and a concurrency limiter. Integer microsecond math gives an exact Retry-After. In-memory store, a SQLite store that is safe across processes on one host, reference Redis Lua scripts, and ASGI/WSGI middleware. Every decision and Retry-After matched a brute-force exact reference on 8,000 seeded traces; boundary attack: fixed window 2.00x, sliding log and counter 1.00x.
-- **[openapi-diff](https://github.com/chasebuilds/openapi-diff)** · OpenAPI 3.0 and 3.1 breaking-change detector (not related to the npm or Java tools of similar names). $ref resolution that refuses URLs, absolute paths, ../ and symlink escapes; template-aware path matching; direction-aware rules (request vs response side) across paths, parameters, bodies, responses, schemas, security and servers; text, Markdown, JSON, SARIF 2.1.0 and HTML; CI exit codes with --fail-on; TOML waivers with expiry. Synthetic eval; one author. CI gate precision 95.5%, recall 91.3% on 1410 synthetic spec pairs; every error from 4 hard cases kept in on purpose.
-- Plus 2 more in the full list below.
-
-#### Security checkups
-
-- **[sigma-forge](https://github.com/chasebuilds/sigma-forge)** · Detection-as-code for Sigma rules, built on detlab's engine: a 29-check linter (9 with autofix), per-rule test cases, and an ATT&CK coverage diff for pull requests with a Navigator layer. Ships as a GitHub Action and a pre-commit hook. 11 example rules covering 13 ATT&CK techniques, all 40 test cases passing.
-- **[kev-radar](https://github.com/chasebuilds/kev-radar)** · Daily ranking of which known-exploited vulnerabilities to patch first, from the CISA KEV, FIRST EPSS and NVD public feeds, with data-quality checks that block a bad refresh and a live dashboard. [Live demo](https://chasebuilds.github.io/kev-radar/).
-- **[patch-sla](https://github.com/chasebuilds/patch-sla)** · Vulnerability remediation SLA tracker in standard-library Python. Reads scanner exports in its own small generic schema and follows each finding across snapshots (fixed, reopened, not rescanned); sets SLA due dates with policy modifiers where the strictest wins; validates and applies exceptions; reports median time to remediate, on-time percentage, aging buckets, burndown and owner rollups. Text, JSON, CSV and HTML. Worked example in the README: due 2026-10-20, median 21.5 days, 75.0% on time. Synthetic data with placeholder CVE ids; does not scan anything.
-- **[osv-lockcheck](https://github.com/chasebuilds/osv-lockcheck)** · Offline-first dependency vulnerability checker. Parses 7 lockfile formats (requirements, poetry, uv, Pipfile.lock, package-lock v2 and v3, pnpm, yarn v1), matches them against a local OSV index for PyPI and npm, ranks findings by CISA KEV, then EPSS 0.1 or higher, then CVSS (or takes KEV and EPSS from kev-radar), and suggests the minimal upgrade that clears every advisory for a package. Python import reachability hint, labelled as a heuristic. Table, JSON, SARIF and HTML output with --fail-on for CI. 613 of 613 advisory ids match the OSV API offline (0 missed, 0 extra); sync 29 s, 190 MB peak RAM.
-- Plus 44 more in the full list below.
-
-#### AI with local models
-
-- **[pdf-qa-local](https://github.com/chasebuilds/pdf-qa-local)** · Ask questions about a folder of PDFs and get answers that cite the file and page. Runs on your own computer, so documents stay private. Right page cited on 29 of 30 test questions, 12 of 12 unanswerable questions refused, in the browser too. [Live demo](https://chasebuilds.github.io/pdf-qa-local/).
-- **[ask-your-spreadsheet](https://github.com/chasebuilds/ask-your-spreadsheet)** · Search a CSV or Excel sheet in plain English, like "customers in Pikeville who owe over $500", with a small AI model that runs in your browser. The file is never uploaded. Right rows in the top 5 on 87.1% of 45 labeled questions (keyword search alone: 43.0%). [Live demo](https://chasebuilds.github.io/ask-your-spreadsheet/).
-- **[receipt-reader-ai](https://github.com/chasebuilds/receipt-reader-ai)** · Reads receipt and invoice photos in your browser and fills a spreadsheet: vendor, date, total, tax and category, with CSV and Excel export. Your files are not uploaded. Total within 1 cent on 60 of 60 held-out receipts; all five fields right on 58 of 60. [Live demo](https://chasebuilds.github.io/receipt-reader-ai/).
-<!--/GROUPS-->
-
-<sub>[Back to top](#top)</sub>
-
-### Live demos
-
-Every project with a demo you can open right now:
-[3D land](https://chasebuilds.github.io/land-feasibility-3d/) · [window hero](https://chasebuilds.github.io/window-hero/) · [dither pond](https://chasebuilds.github.io/dither-pond/) · [notebook shelf](https://chasebuilds.github.io/notebook-shelf/) · [liquid logo](https://chasebuilds.github.io/liquid-logo-studio/) · [cursor fluid](https://chasebuilds.github.io/cursor-fluid/) · [3D showcase](https://chasebuilds.github.io/r3f-showcase/) · [motion gallery](https://chasebuilds.github.io/motion-design-gallery/) · [local business site](https://chasebuilds.github.io/local-business-site/) · [listing kit](https://chasebuilds.github.io/listing-kit/) · [net sheet and CMA](https://chasebuilds.github.io/seller-net-sheet-cma/) · [showing routes](https://chasebuilds.github.io/showing-route-planner/) · [comps grid](https://chasebuilds.github.io/comparable-sales-grid/) · [home value model](https://chasebuilds.github.io/home-value-model/) · [income approach](https://chasebuilds.github.io/income-approach-valuation/) · [cost approach](https://chasebuilds.github.io/cost-approach-calculator/) · [ratio study](https://chasebuilds.github.io/assessment-ratio-study/) · [market trends](https://chasebuilds.github.io/housing-market-trends/) · [listing normalizer](https://chasebuilds.github.io/listing-data-normalizer/) · [valuation report](https://chasebuilds.github.io/valuation-report-builder/) · [field service app](https://chasebuilds.github.io/field-service-pwa/) · [analytics dashboard](https://chasebuilds.github.io/react-analytics-dashboard/) · [reporting system](https://chasebuilds.github.io/automated-reporting-system/) · [PC build planner](https://chasebuilds.github.io/pc-build-planner/) · [security check](https://chasebuilds.github.io/site-security-check/) · [county study](https://chasebuilds.github.io/small-business-county-study/) · [WebGPU kit](https://chasebuilds.github.io/webgpu-agent-kit/) · [PII redactor](https://chasebuilds.github.io/pii-redactor/) · [spreadsheet cleaner](https://chasebuilds.github.io/excel-cleaner-pro/) · [spreadsheet diff](https://chasebuilds.github.io/spreadsheet-diff/) · [address cleaner](https://chasebuilds.github.io/address-normalizer/) · [combine and split files](https://chasebuilds.github.io/csv-combine-split/) · [PDF to Excel](https://chasebuilds.github.io/pdf-to-excel/) · [PDF tables](https://chasebuilds.github.io/pdf-table-extractor/) · [formula auditor](https://chasebuilds.github.io/excel-formula-auditor/) · [transaction categorizer](https://chasebuilds.github.io/transaction-categorizer/) · [product matcher](https://chasebuilds.github.io/product-matcher/) · [JSON to tables](https://chasebuilds.github.io/json-to-tables/) · [list merger](https://chasebuilds.github.io/data-merger/) · [data checks](https://chasebuilds.github.io/data-quality-checks/) · [Excel to SQL](https://chasebuilds.github.io/excel-to-sql/) · [lead list checks](https://chasebuilds.github.io/lead-list-qa/) · [Sheets automations](https://chasebuilds.github.io/sheets-automations/) · [booking](https://chasebuilds.github.io/appointment-booking-api/) · [table export](https://chasebuilds.github.io/table-export-extension/)
-
-### How I work
+<table>
+<tr><th width="50%" align="left">Working together</th><th width="50%" align="left">How every tool is tested</th></tr>
+<tr><td valign="top">
 
 1. **Free call.** You show me the job: the spreadsheet, the PDFs, the website you wish you had.
 2. **Free sample.** I clean a piece of your file or mock up your page, so you see the result before you decide.
 3. **Build.** I do the job and send it back with a list of every change.
 4. **Handoff.** You own everything. Your files are deleted from my side once you confirm it's good.
 
-### How I test
+</td><td valign="top">
 
 - **Measured, not claimed.** Each tool is scored by a script against data where the right answer is known. Repos say what they were tested on and where they fall short.
 - **Checkable.** Uncertain results go to a review sheet instead of being guessed.
 - **Tested code.** Every repo runs linting, type checks and tests on each push.
 - **Written from scratch.** Shaders, solvers and models are my own code; projects that started from an idea elsewhere credit it in their README.
 
-### Tech stack
+</td></tr>
+</table>
 
-**Languages:** Python, TypeScript, JavaScript, SQL, GLSL, WGSL<br>
-**Web and 3D:** React, Three.js, React Three Fiber, WebGL2, WebGPU, Vite, PWAs<br>
-**Data:** pandas, DuckDB, scikit-learn, openpyxl, pdfplumber<br>
-**Backend and AI:** FastAPI, Ollama (local models), MCP servers, Google Apps Script<br>
-**Quality:** pytest, ruff, mypy, Playwright, Lighthouse, GitHub Actions
+| Stack | |
+|---|---|
+| **Languages** | Python, TypeScript, JavaScript, SQL, GLSL, WGSL |
+| **Web and 3D** | React, Three.js, React Three Fiber, WebGL2, WebGPU, Vite, PWAs |
+| **Data** | pandas, DuckDB, scikit-learn, openpyxl, pdfplumber |
+| **Backend and AI** | FastAPI, Ollama (local models), MCP servers, Google Apps Script |
+| **Quality** | pytest, ruff, mypy, Playwright, Lighthouse, GitHub Actions |
 
-### Services
+<details>
+<summary><b>FAQ, privacy and license</b></summary>
 
-Website builds and care · 3D window heroes and interactive scenes · spreadsheet cleanup · PDF to Excel · receipts to spreadsheets · reports and dashboards · small automations · website security checkups · Google Business Profile setup · online booking · real estate data tools
-
-Details on [chasebuilds.github.io](https://chasebuilds.github.io).
-
-### Work with me
-
-[**Book a free 30-minute call**](https://calendly.com/chasebuilds-ky/30min) · [Website](https://chasebuilds.github.io) · Based in Eastern Kentucky, working with anyone remotely.
-
-### FAQ
+#### FAQ
 
 **Do I need to know anything technical?** No. You send the file or describe the job; I send back something that works.<br>
 **Can I see it before I commit?** Yes. Every job starts with a free sample or mockup.<br>
 **Who owns the result?** You do, including the code.<br>
 **Is my data safe?** See [Privacy](#privacy).
 
-### Privacy
+#### Privacy
 
 Client files are used only for the job and deleted once you confirm the result. Local AI tools run on your own machine. The window-hero camera is off until a visitor turns it on, and video never leaves their device. Security checkups are passive and only run on sites you own, with your OK.
 
-### Reuse and license
+#### Reuse and license
 
 Every project here is MIT licensed unless its README says otherwise. Clone it, run it, adapt it. Issues and pull requests are welcome.
 
-### Now building
+</details>
 
-A notebook-style redesign of the portfolio site, and more options for the 3D scenes.
+<p align="center"><b>Services</b><br><sub>Website builds and care · 3D window heroes and interactive scenes · spreadsheet cleanup · PDF to Excel · receipts to spreadsheets · reports and dashboards · small automations · website security checkups · Google Business Profile setup · online booking · real estate data tools</sub></p>
+<p align="center"><a href="https://calendly.com/chasebuilds-ky/30min"><b>Book a free 30-minute call</b></a> · <a href="https://chasebuilds.github.io">Website</a> · <a href="https://www.upwork.com/freelancers/~0107f20574d26eac0e">Upwork</a><br><sub>Based in Eastern Kentucky, working with anyone remotely. Now building: A notebook-style redesign of the portfolio site, and more options for the 3D scenes.</sub></p>
 
-<sub>[Back to top](#top)</sub>
+---
 
 <a id="all-projects"></a>
 
